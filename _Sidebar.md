@@ -1,1 +1,2 @@
 - [http vs https port](https://johngrib.github.io/wiki/why-http-80-https-443/)
+- https certificattion with nginx : https://letsencrypt.org/

@@ -14,5 +14,5 @@
 ### TCP/IP Stack work
 - TCP : Connection-oriented data transmission
 - IP : Connectionless data transmission
-![https://www.linkedin.com/pulse/what-tcpip-stack-phillip-zito/](https://media.licdn.com/dms/image/C4D12AQFvw8gza9M--A/article-inline_image-shrink_400_744/0/1520143285175?e=1683763200&v=beta&t=8mM43d-ueFTD-8Qj1NhF25Ov5wtG_8qhHo9kfe9TwtU)
+<img alt="https://www.linkedin.com/pulse/what-tcpip-stack-phillip-zito/" src="https://media.licdn.com/dms/image/C4D12AQFvw8gza9M--A/article-inline_image-shrink_400_744/0/1520143285175?e=1683763200&v=beta&t=8mM43d-ueFTD-8Qj1NhF25Ov5wtG_8qhHo9kfe9TwtU" width=100% />
 

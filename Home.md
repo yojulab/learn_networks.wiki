@@ -1,4 +1,4 @@
-#### [컴퓨터 네트워크 역사 인포그래픽](https://aoacjbtu.gensparkspace.com/)
+#### [컴퓨터 네트워크 역사 인포그래픽](https://aoacjbtu.gensparkspace.com/), [컴퓨터 네트워크 발전사 에피소드](https://mjnfhfza.gensparkspace.com/)
 #### [네트워크 엔지니어를 위한 OSI 7계층 가이드](https://fmzrhkzh.gensparkspace.com/), [notebooklm](https://notebooklm.google.com/notebook/a4fc3f01-3c27-42cb-9f96-569fff22b1c8)
 - refer : [08.Network](https://docs.google.com/presentation/d/1DEmm6JpZGDzYi2zmGXuLgxZ2QPyRtKJoZ1f8XIhok5U/edit?usp=sharing)
 
